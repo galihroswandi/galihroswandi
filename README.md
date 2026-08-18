@@ -1,221 +1,320 @@
-# Hi, I'm Galih Roswandi 👋
+<div align="center">
 
-### Web Developer → Software & Embedded Systems
+# 👋 Hi, I'm Galih Roswandi
 
-I build software with a focus on **web applications, financial products, and embedded systems**.  
-Currently, I'm expanding from modern web development into **C/C++ and microcontroller development**.
+### `Web Developer` · `Product Builder` · `C++ / Embedded Learner`
 
-I enjoy turning ideas into working products — from designing interfaces and building full-stack applications to experimenting with hardware and low-level programming.
+I build digital products, explore software engineering, and increasingly work closer to the hardware.
 
----
+<p>
+  <a href="https://github.com/galihroswandi">
+    <img src="https://img.shields.io/github/followers/galihroswandi?label=Followers&style=flat-square&logo=github" alt="GitHub followers">
+  </a>
+  <a href="https://github.com/galihroswandi?tab=repositories">
+    <img src="https://img.shields.io/github/stars/galihroswandi?label=Stars&style=flat-square&logo=github" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/galihroswandi">
+    <img src="https://komarev.com/ghpvc/?username=galihroswandi&style=flat-square&color=3b82f6" alt="Profile views">
+  </a>
+</p>
 
-## 🚀 What I'm Working On
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=120&section=header" width="100%" alt="Header">
 
-| Project | Description | Stack | Status |
-|---|---|---|---|
-| 💰 **Flowvest** | Personal finance platform for tracking cash flow, assets, investments, goals, and net worth | Next.js · TypeScript · Supabase | 🟢 Active |
-| ⚓ **KSSR-18M** | C++ project focused on strengthening my software & embedded programming fundamentals | C++ | 🟢 Active |
-| 🔧 **Embedded Learning Log** | A learning repository documenting my journey into embedded systems and microcontrollers | C++ · PlatformIO · Arduino | 🟢 Active |
-| 📚 **CPP Learning Fasttrack** | Structured practice and experiments while deepening my C++ fundamentals | C++ | 🟢 Active |
-| 🛒 **E-Commerce** | Web application experiment exploring modern e-commerce development | JavaScript | 🟡 Experiment |
-| ⛓️ **Learn Solidity** | Exploring smart contracts and blockchain development | Solidity | 🟡 Learning |
-
----
-
-## ⭐ Featured Projects
-
-### 💰 Flowvest
-
-> **Understand your money. See your progress.**
-
-Flowvest is a personal finance application I am building from a real-world need.
-
-Instead of focusing only on income and expenses, Flowvest is designed to provide a broader picture of a person's financial condition:
-
-- 📊 Cash flow tracking
-- 💳 Assets & accounts
-- 📈 Investments
-- 🎯 Financial targets
-- 💰 Net worth
-- 🧾 Transaction management
-- 📅 Financial history & progress
-
-**Tech:** `Next.js` `TypeScript` `Supabase`
-
-[View Repository →](https://github.com/galihroswandi/flowvest)
+</div>
 
 ---
 
-### ⚓ KSSR-18M
+## 🧑‍💻 About Me
 
-A C++ project where I am pushing myself beyond web development and strengthening my understanding of software engineering at a lower level.
+I'm a developer who started from the **web** and is now deliberately expanding toward **software engineering and embedded systems**.
 
-The project is part of my transition toward **C++ / embedded development**, with an emphasis on writing clearer, more structured, and maintainable C++ code.
-
-**Tech:** `C++`
-
-[View Repository →](https://github.com/galihroswandi/KSSR-18M)
-
----
-
-### 🔧 Embedded Learning Log
-
-My personal laboratory for learning embedded systems.
-
-This repository documents experiments, exercises, and discoveries while learning how software interacts with hardware.
-
-Current areas of exploration:
-
-- 🔌 Arduino & microcontrollers
-- ⚙️ C/C++ for embedded systems
-- 🧩 PlatformIO
-- 📡 Serial communication
-- 🧠 MCU fundamentals
-- 🔬 Hardware experiments
-
-**Tech:** `C++` `Arduino` `PlatformIO`
-
-[View Repository →](https://github.com/galihroswandi/embedded-learning-log)
-
----
-
-### 📚 CPP Learning Fasttrack
-
-A focused learning space for improving my C++ fundamentals through small programs, experiments, and problem-solving.
-
-The goal is not simply to learn syntax, but to understand how C++ works and build stronger programming fundamentals.
-
-**Tech:** `C++`
-
-[View Repository →](https://github.com/galihroswandi/cpp-learning-fasttrack)
-
----
-
-## 🧭 My Current Direction
+I like building things that solve real problems — not just coding exercises.
 
 ```text
 Web Development
       │
-      ├── Next.js
+      ├── Next.js / React
       ├── TypeScript
-      ├── React
       └── Supabase
-             │
-             ▼
-      Software Engineering
-             │
-             ├── C++
-             ├── Data Structures
-             ├── System Fundamentals
-             └── Git / GitHub
-             │
-             ▼
-      Embedded Systems
-             │
-             ├── Arduino
-             ├── PlatformIO
-             ├── Microcontrollers
-             └── Hardware ↔ Software
+      │
+      ▼
+Software Engineering
+      │
+      ├── C++
+      ├── Architecture
+      ├── Data Structures
+      └── Git / Linux
+      │
+      ▼
+Embedded Systems
+      │
+      ├── Arduino
+      ├── PlatformIO
+      ├── Microcontrollers
+      └── Hardware ↔ Software
 ```
 
-I'm particularly interested in the intersection between **software engineering and physical systems**.
+> **Current focus:** becoming a stronger engineer by understanding both the application layer and what happens closer to the machine.
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 What I'm Building
 
-### Web
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 💰 Flowvest
 
-### Backend & Database
+**Personal finance platform**
 
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+A product I'm building from a simple question:
 
-### Embedded & Systems
+> *"How can I understand my entire financial condition in one place?"*
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+Flowvest goes beyond income & expenses and explores:
+
+- 💸 Cash flow
+- 🏦 Accounts & assets
+- 📈 Investments
+- 🎯 Financial goals
+- 💰 Net worth
+- 📊 Financial progress
+
+**Stack**
+
+`Next.js` `TypeScript` `Supabase`
+
+<a href="https://github.com/galihroswandi/flowvest">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="View Flowvest">
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⚓ KSSR-18M
+
+**C++ / software engineering project**
+
+A project I'm using to push beyond web development and strengthen my C++ fundamentals.
+
+The goal is to become comfortable with:
+
+- 🧠 C++ fundamentals
+- 🧩 Program structure
+- ⚙️ Low-level concepts
+- 🧱 Maintainable code
+- 🔬 Experiment-driven learning
+
+**Stack**
+
+`C++`
+
+<a href="https://github.com/galihroswandi/KSSR-18M">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="View KSSR-18M">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🔧 Embedded Learning Log
+
+**My embedded systems laboratory**
+
+A living repository where I document experiments and lessons while learning microcontrollers.
+
+Currently exploring:
+
+- 🔌 Arduino
+- ⚙️ C/C++
+- 🛠️ PlatformIO
+- 📡 Serial communication
+- 🧠 MCU fundamentals
+- 🔬 Hardware experiments
+
+<a href="https://github.com/galihroswandi/embedded-learning-log">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="View Embedded Learning Log">
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📚 C++ Learning Fasttrack
+
+**Structured C++ practice**
+
+A focused space for exercises, experiments, and small programs while strengthening my C++ foundation.
+
+The goal is not just to learn syntax — but to understand **why the code works**.
+
+`C++` `Problem Solving` `Programming Fundamentals`
+
+<a href="https://github.com/galihroswandi/cpp-learning-fasttrack">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="View C++ Learning Fasttrack">
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🧪 Experiments & Other Work
+
+| Project | What it is | Tech |
+|:---|:---|:---|
+| 🛒 **E-Commerce** | Exploring e-commerce application development | `JavaScript` |
+| ⛓️ **Learn Solidity** | Learning smart contracts & blockchain fundamentals | `Solidity` |
+| 🌐 **Personal Portfolio** | My personal website and portfolio | `TypeScript` |
+
+<p>
+  <a href="https://github.com/galihroswandi/E-commerce">E-Commerce ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/galihroswandi/Learn-Solidity">Solidity ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/galihroswandi/Personal-Portfolio">Portfolio ↗</a>
+</p>
+
+---
+
+# 🛠️ Technologies
+
+### Frontend & Web
+
+<p>
+<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,html,css,tailwind" alt="Web technologies">
+</p>
+
+### Backend & Data
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres" alt="Backend technologies">
+</p>
+
+### Systems & Embedded
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,arduino,linux" alt="Systems technologies">
+</p>
 
 ### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools">
+</p>
 
 ---
 
-## 📌 Other Projects
+# 📊 GitHub Activity
 
-### 🛒 E-Commerce
+<div align="center">
 
-A JavaScript-based e-commerce project exploring application structure, user flows, and modern web development.
+<img src="https://github-readme-stats.vercel.app/api?username=galihroswandi&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="165" alt="GitHub statistics">
 
-[View Repository →](https://github.com/galihroswandi/E-commerce)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=galihroswandi&layout=compact&hide_border=true&langs_count=8" height="165" alt="Top languages">
 
-### ⛓️ Learn Solidity
+</div>
 
-A learning repository for exploring Solidity and the fundamentals of smart contract development.
+<br>
 
-[View Repository →](https://github.com/galihroswandi/Learn-Solidity)
+<div align="center">
 
-### 🌐 Personal Portfolio
+<img src="https://streak-stats.demolab.com?user=galihroswandi&hide_border=true" alt="GitHub streak">
 
-My personal website and portfolio showcasing my work, skills, and experiments.
-
-[View Repository →](https://github.com/galihroswandi/Personal-Portfolio)
+</div>
 
 ---
 
-## 📈 Currently Learning
-
-- C++ beyond basic syntax
-- Object-oriented programming & modern C++
-- Data structures & algorithms
-- Embedded programming
-- Microcontroller architecture
-- Hardware / software interaction
-- PlatformIO
-- System-level programming concepts
-
----
-
-## 🎯 2026 Goals
+# 🧭 2026 Roadmap
 
 ```text
-[✓] Strengthen modern web development skills
-[✓] Build and iterate on Flowvest
-[ ] Become comfortable with C++
-[ ] Build real embedded projects
-[ ] Understand microcontroller fundamentals
-[ ] Improve software architecture skills
-[ ] Build products that connect software with the real world
+WEB
+████████████████████████████████████████  Strong foundation
+
+C++
+████████████████████░░░░░░░░░░░░░░░░░░  Deepening
+
+EMBEDDED
+████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  Exploring
+
+SYSTEMS
+███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  Learning
 ```
 
----
+### Current goals
 
-## 💡 Philosophy
-
-> **Build. Break. Understand. Improve.**
-
-I believe the best way to learn engineering is to build real things, encounter real problems, understand why they happen, and improve the system step by step.
-
----
-
-## 📫 Let's Connect
-
-If you're interested in **web development, C++, embedded systems, or building products**, feel free to explore my repositories.
-
-**GitHub:** [@galihroswandi](https://github.com/galihroswandi)
+- [x] Build and ship real web applications
+- [x] Start building Flowvest
+- [x] Begin serious C++ learning
+- [x] Start working with Arduino & PlatformIO
+- [ ] Build complete embedded projects
+- [ ] Go deeper into C++ and system fundamentals
+- [ ] Connect software engineering with real-world hardware
+- [ ] Keep building products instead of only tutorials
 
 ---
 
-<p align="center">
-  <sub>Building software today, exploring systems closer to the hardware tomorrow.</sub>
-</p>
+# 🧠 How I Learn
+
+```cpp
+while (learning) {
+    build();
+    break_things();
+    understand_why();
+    improve();
+}
+```
+
+I prefer learning through **real projects, experiments, debugging, and iteration**.
+
+A project doesn't have to be perfect to be valuable.
+
+It just needs to teach me something I didn't understand yesterday.
+
+---
+
+# 🌱 Beyond the Code
+
+I'm especially interested in the intersection of:
+
+**Software × Products × Systems × Hardware**
+
+That's why my repositories may look a little different from each other.
+
+One day I'm building a financial product with Next.js.
+
+Another day I'm debugging a C++ program.
+
+Another day I'm connecting an Arduino to a computer.
+
+For me, they're all part of the same journey:
+
+> **becoming a better engineer.**
+
+---
+
+# 📫 Find Me
+
+<div align="center">
+
+<a href="https://github.com/galihroswandi">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://github.com/galihroswandi/Personal-Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
+
+<br><br>
+
+### Thanks for visiting 👋
+
+*If something here interests you, feel free to explore the repositories.*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt="Footer">
