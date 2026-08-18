@@ -193,7 +193,7 @@ The goal is not just to learn syntax — but to understand **why the code works*
 ### Backend & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,mysql,postgres" alt="Backend technologies">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,supabase,mysql,postgres" alt="Backend technologies">
 </p>
 
 ### Systems & Embedded
