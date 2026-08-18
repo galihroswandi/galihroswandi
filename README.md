@@ -205,7 +205,7 @@ The goal is not just to learn syntax — but to understand **why the code works*
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,claude,figma" alt="Development tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion" alt="Development tools">
 </p>
 
 ---
