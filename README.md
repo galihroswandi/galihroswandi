@@ -187,13 +187,13 @@ The goal is not just to learn syntax — but to understand **why the code works*
 ### Frontend & Web
 
 <p>
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,html,css,tailwind" alt="Web technologies">
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,vue,typescript,javascript,html,css,tailwind" alt="Web technologies">
 </p>
 
 ### Backend & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres" alt="Backend technologies">
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,mysql,postgres" alt="Backend technologies">
 </p>
 
 ### Systems & Embedded
@@ -205,7 +205,7 @@ The goal is not just to learn syntax — but to understand **why the code works*
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,claude,figma" alt="Development tools">
 </p>
 
 ---
