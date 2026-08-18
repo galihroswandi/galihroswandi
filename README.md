@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Galih%20Roswandi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20Product%20Builder%20%C2%B7%20Embedded%20Learner&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Galih%20Roswandi&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Web%20Developer%20%C2%B7%20Product%20Builder%20%C2%B7%20Embedded%20Learner&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header">
+
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=800&color=60A5FA&center=true&vCenter=true&multiline=true&repeat=true&width=500&height=60&lines=Building+products+that+solve+real+problems;Web+→+Software+Engineering+→+Embedded;One+commit+closer+to+understanding+the+machine)](https://git.io/typing-svg)
 
 <br>
 
